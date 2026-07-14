@@ -1,0 +1,49 @@
+.brand-hero {
+  background: #ffffff;
+  border-bottom: 1px solid var(--color-border);
+  padding: 40px 0;
+
+  h1 {
+    font-size: 2rem;
+    margin: 0 0 12px;
+    letter-spacing: -0.02em;
+  }
+
+  .brand-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    color: var(--color-muted);
+    font-size: 0.95rem;
+    margin-top: 14px;
+
+    strong {
+      color: var(--color-text);
+    }
+  }
+}
+
+.brand-body {
+  padding: 32px 0 48px;
+
+  .content {
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 28px;
+    font-size: 1.02rem;
+  }
+}
+
+.page-body {
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 32px;
+  margin: 48px 0;
+
+  h1 {
+    margin-top: 0;
+    font-size: 1.75rem;
+  }
+}

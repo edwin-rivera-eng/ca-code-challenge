@@ -8,3 +8,13 @@ wp-content/uploads/wp-personal-data-exports/
 
 # Interviewer-only material — never shipped to candidates.
 interviewer/
+
+# Django / frontend
+.venv/
+backend/db.sqlite3
+backend/**/__pycache__/
+backend/**/*.pyc
+frontend/brand-list/node_modules/
+frontend/brand-list/dist/
+*.css.map
+

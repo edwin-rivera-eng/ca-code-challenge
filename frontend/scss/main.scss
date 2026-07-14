@@ -1,0 +1,20 @@
+// Theme entrypoint — compiles to backend/static/css/theme.css
+//
+// Structure:
+//   _tokens.scss          design tokens (colors, radius, type, layout)
+//   _base.scss            reset + element defaults
+//   _layout.scss          containers, sections, grids
+//   components/           one partial per UI surface
+
+@use "tokens";
+@use "base";
+@use "layout";
+@use "components/header";
+@use "components/hero";
+@use "components/card";
+@use "components/stars";
+@use "components/badge";
+@use "components/brand";
+@use "components/review";
+@use "components/footer";
+@use "components/pagination";
