@@ -1,0 +1,159 @@
+/* Component-scoped styles. Relies on theme CSS variables when mounted in Django. */
+
+.brand-list__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-end;
+  margin-bottom: 28px;
+  padding: 20px;
+  background: var(--color-card, #fff);
+  border: 1px solid var(--color-border, #e5e7eb);
+  border-radius: var(--radius, 10px);
+}
+
+.brand-list__filters {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  flex: 1 1 280px;
+}
+
+.brand-list__filters legend {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  padding: 0;
+}
+
+.brand-list__filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.brand-list__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--color-border, #e5e7eb);
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+
+.brand-list__chip:has(input:checked) {
+  border-color: var(--color-primary, #0f766e);
+  background: var(--color-badge-bg, #ecfdf5);
+  color: var(--color-primary-dark, #115e59);
+}
+
+.brand-list__chip:focus-within {
+  outline: 2px solid var(--color-primary, #0f766e);
+  outline-offset: 2px;
+}
+
+.brand-list__chip input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.brand-list__sort {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 200px;
+}
+
+.brand-list__sort label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.brand-list__sort select {
+  font: inherit;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border, #e5e7eb);
+  background: #fff;
+}
+
+.brand-list__sort select:focus {
+  outline: 2px solid var(--color-primary, #0f766e);
+  outline-offset: 2px;
+}
+
+.brand-list__status {
+  padding: 28px;
+  text-align: center;
+  color: var(--color-muted, #6b7280);
+}
+
+.brand-list__status--error {
+  color: #991b1b;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: var(--radius, 10px);
+}
+
+.brand-list__status--error button {
+  margin-top: 12px;
+  font: inherit;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--color-primary, #0f766e);
+  background: var(--color-primary, #0f766e);
+  color: #fff;
+  cursor: pointer;
+}
+
+.brand-list__status--error button:focus {
+  outline: 2px solid var(--color-primary-dark, #115e59);
+  outline-offset: 2px;
+}
+
+.brand-list__summary {
+  margin: 0 0 16px;
+}
+
+.brand-list__count {
+  margin-left: 4px;
+}
+
+.brand-list__snippet {
+  margin: 4px 0 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--color-primary, #0f766e);
+  background: #f8fafc;
+  font-size: 0.88rem;
+  color: var(--color-body-soft, #374151);
+}
+
+.brand-list__snippet p {
+  margin: 0 0 6px;
+}
+
+.brand-list__snippet footer {
+  color: var(--color-muted, #6b7280);
+  font-size: 0.82rem;
+}
+
+.brand-list__snippet cite {
+  font-style: normal;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .brand-list__controls {
+    padding: 16px;
+  }
+
+  .brand-list__sort {
+    width: 100%;
+  }
+}

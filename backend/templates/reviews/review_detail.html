@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% load review_extras %}
+
+{% block title %}{{ review.title }} · Brand Reviews{% endblock %}
+
+{% block content %}
+<section class="review-hero">
+  <div class="container">
+    {% if review.brand %}
+      <div class="brand-link">
+        <a href="{% url 'brand-detail' review.brand.slug %}">&larr; {{ review.brand.name }}</a>
+      </div>
+    {% endif %}
+    <h1>{{ review.title }}</h1>
+    <div>{% stars review.rating %}</div>
+    <div class="review-byline" style="margin-top:8px;">
+      {{ review.reviewer_name }}{% if review.reviewer_location %}, {{ review.reviewer_location }}{% endif %}
+      &middot; {{ review.published_at|date:"F j, Y" }}
+      {% if review.author %}&middot; Posted by {{ review.author.display_name }}{% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="brand-body">
+  <div class="container">
+    <div class="content">
+      {{ review.body|linebreaks }}
+    </div>
+  </div>
+</section>
+{% endblock %}
